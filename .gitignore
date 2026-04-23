@@ -1,0 +1,13 @@
+# Environment variables (VERY IMPORTANT)
+.env
+
+
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+*.log

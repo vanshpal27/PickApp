@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  db-service:
+    image: mysql:latest
+    container_name: user-db
+    environment:
+      MYSQL_DATABASE: pick
+      MYSQL_ROOT_PASSWORD: 123456
+    ports:
+      - "3306:3306"
+    volumes:
+      - pickDb:/var/lib/mysql
+
+
+volumes:
+  pickDb:
